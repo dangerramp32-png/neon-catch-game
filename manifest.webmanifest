@@ -5,7 +5,7 @@
   "description": "Catch falling objects, collect coins and survive!",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "standalone",
+  "display": "full screen",
   "orientation": "portrait",
   "background_color": "#080b20",
   "theme_color": "#00ffe0",
