@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dangerramp32_png.twa",
+        "sha256_cert_fingerprints": ["76:D6:BF:42:EC:06:55:89:B4:38:64:05:98:F1:30:F2:79:ED:93:80:80:7C:27:8A:30:24:AD:19:40:2A:F7:39"]
+      }
+    }]
