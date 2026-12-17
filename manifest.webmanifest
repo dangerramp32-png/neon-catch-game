@@ -1,6 +1,8 @@
+
 {
   "name": "Neon Catch Ultimate",
   "short_name": "Neon Catch",
+  "description": "Catch falling objects, collect coins and survive!",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -12,6 +14,12 @@
       "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "./neon_catch_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
+
